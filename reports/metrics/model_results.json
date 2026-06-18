@@ -1,0 +1,39 @@
+{
+  "LogisticRegression": {
+    "Accuracy": 0.6189,
+    "Precision": 0.3513,
+    "Recall": 0.6953,
+    "F1": 0.4667,
+    "ROC_AUC": 0.7053,
+    "CV_F1_Mean": 0.5006,
+    "CV_F1_Std": 0.0136
+  },
+  "RandomForest": {
+    "Accuracy": 0.6749,
+    "Precision": 0.3795,
+    "Recall": 0.5592,
+    "F1": 0.4522,
+    "ROC_AUC": 0.7044,
+    "CV_F1_Mean": 0.4679,
+    "CV_F1_Std": 0.0163
+  },
+  "GradientBoosting": {
+    "Accuracy": 0.7608,
+    "Precision": 0.5047,
+    "Recall": 0.1598,
+    "F1": 0.2427,
+    "ROC_AUC": 0.6921,
+    "CV_F1_Mean": 0.2311,
+    "CV_F1_Std": 0.0233
+  },
+  "XGBoost": {
+    "Accuracy": 0.6253,
+    "Precision": 0.3516,
+    "Recall": 0.6657,
+    "F1": 0.4601,
+    "ROC_AUC": 0.6965,
+    "CV_F1_Mean": 0.477,
+    "CV_F1_Std": 0.0174
+  },
+  "best_model": "LogisticRegression"
+}
